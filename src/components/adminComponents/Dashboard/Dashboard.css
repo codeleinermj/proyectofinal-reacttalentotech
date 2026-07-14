@@ -1,0 +1,103 @@
+.dashboard {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1.8rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  color: var(--text);
+}
+
+/* ---------------- HEADER ---------------- */
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.8rem;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: var(--text);
+}
+
+.header-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* ---------------- ACCIONES ---------------- */
+
+.dashboard-actions {
+  margin-bottom: 2rem;
+}
+
+.dashboard .action-card.disabled {
+  pointer-events: none;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dashboard-actions h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+}
+
+.actions-grid {
+  display: flex;
+  gap: 1rem;
+}
+
+.action-card {
+  flex: 1;
+  padding: 1.5rem;
+  font-size: 1.2rem;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  color: var(--text);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  transition:
+    border-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+.action-card:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.header-actions button {
+  background-color: transparent;
+  border: 1px solid var(--danger);
+  color: var(--danger);
+}
+
+.header-actions button:hover {
+  background-color: var(--danger);
+  color: #fff;
+}
+
+/* ---------------- AYUDA ---------------- */
+
+.dashboard-help {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.dashboard-help h3 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+}
